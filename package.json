@@ -10,6 +10,7 @@
     "tts"
   ],
   "license": "MIT",
+  "author": "nikitaclicks",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/nikitaclicks/pi-vo.git"
@@ -17,6 +18,16 @@
   "homepage": "https://github.com/nikitaclicks/pi-vo",
   "bugs": {
     "url": "https://github.com/nikitaclicks/pi-vo/issues"
+  },
+  "files": [
+    "README.md",
+    "docs",
+    "extensions",
+    "tsconfig.json"
+  ],
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "pack:check": "npm pack --dry-run"
   },
   "pi": {
     "extensions": [
