@@ -1,0 +1,33 @@
+{
+  "name": "pi-vo",
+  "version": "0.1.0",
+  "private": false,
+  "description": "Voice-over summaries for the pi coding agent: short spoken updates about what the model is doing.",
+  "keywords": [
+    "pi-package",
+    "pi-extension",
+    "voice-over",
+    "tts"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nikitaclicks/pi-vo.git"
+  },
+  "homepage": "https://github.com/nikitaclicks/pi-vo",
+  "bugs": {
+    "url": "https://github.com/nikitaclicks/pi-vo/issues"
+  },
+  "pi": {
+    "extensions": [
+      "./extensions"
+    ]
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "*"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "typescript": "^7.0.2"
+  }
+}
