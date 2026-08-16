@@ -1,5 +1,5 @@
 {
-  "name": "pi-vo",
+  "name": "@nikitadmitry/pi-vo",
   "version": "0.1.0",
   "private": false,
   "description": "Voice-over summaries for the pi coding agent: short spoken updates about what the model is doing.",
